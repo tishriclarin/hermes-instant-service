@@ -13,3 +13,6 @@
 OpenTimestamps receipt pending; private evidence retained separately. No production deployment.
 
 | H-FUTURE-001 | Human–AI convergence research | H-005, scientific feasibility and independent approval | Long-term research only |
+
+| H-BRAND-001 | Approved shared logo and repository information | H-001 | Added on review branch |
+| H-BRAND-002 | Publish final product banner | H-BRAND-001 and design approval | Pending |
