@@ -11,3 +11,5 @@
 | H-007 | Cross-platform and security validation | H-006 | Pending |
 
 OpenTimestamps receipt pending; private evidence retained separately. No production deployment.
+
+| H-FUTURE-001 | Human–AI convergence research | H-005, scientific feasibility and independent approval | Long-term research only |
