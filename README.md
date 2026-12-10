@@ -13,3 +13,6 @@ Initial domain scaffold only. Run `cargo test`. No production readiness claims. 
 **Build. Own. Control. Evolve.**
 
 One instruction. One ecosystem. Limitless creation.
+
+## Futuristic research
+See [Human–AI convergence](docs/future/human-ai-convergence.md) for the long-term BCI and independently trained AI Self research vision.
